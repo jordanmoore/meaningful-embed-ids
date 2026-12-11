@@ -1,0 +1,16 @@
+{
+  "name": "meaningful-embed-ids",
+  "version": "1.0.0",
+  "description": "Give a block a readable ID made from its own words, then copy an embed or link to it.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "esbuild": "^0.20.0",
+    "obsidian": "latest",
+    "typescript": "^5.3.0"
+  }
+}
