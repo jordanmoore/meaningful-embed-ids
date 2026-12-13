@@ -79,7 +79,7 @@ export default class MeaningfulEmbedIdsPlugin extends Plugin {
     const line = lines[target.line];
     editor.replaceRange(
       ` ^${id}`,
-      { line: target.line, ch: line.trimEnd().length },
+      { line: target.line, ch: line.replace(/\s+$/, "").length },
       { line: target.line, ch: line.length }
     );
     // Keep the cursor where it was instead of letting it ride past the new ID.

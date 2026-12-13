@@ -1,7 +1,7 @@
 {
   "id": "meaningful-embed-ids",
   "name": "Meaningful Embed IDs",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "1.4.0",
   "description": "Give a block a readable ID made from its own words, then copy an embed or link to it.",
   "author": "Jordan Moore",

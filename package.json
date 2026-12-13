@@ -1,6 +1,6 @@
 {
   "name": "meaningful-embed-ids",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Give a block a readable ID made from its own words, then copy an embed or link to it.",
   "main": "main.js",
   "scripts": {
